@@ -1,0 +1,48 @@
+.reply-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  margin: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* USER LIST */
+.user {
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 8px;
+  background: #f3f4ff;
+  cursor: pointer;
+}
+
+/* CHAT */
+.chat-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-top: 10px;
+}
+
+.message {
+  padding: 10px 14px;
+  border-radius: 12px;
+  margin-top: 10px;
+  max-width: 70%;
+}
+
+.left-msg {
+  background: #e5e7ff;
+}
+
+.right-msg {
+  background: linear-gradient(90deg,#4f6cf7,#6f8dff);
+  color: white;
+  margin-left: auto;
+}
